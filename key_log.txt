@@ -1,0 +1,13 @@
+2026-03-14 06:57:39,762: Key pressed: h
+2026-03-14 06:57:39,918: Key pressed: e
+2026-03-14 06:57:40,749: Key pressed: l
+2026-03-14 06:57:40,874: Key pressed: l
+2026-03-14 06:57:41,061: Key pressed: i
+2026-03-14 06:57:41,298: Special key pressed: Key.enter
+2026-03-14 06:57:43,038: Key pressed: k
+2026-03-14 06:57:43,210: Key pressed: i
+2026-03-14 06:57:44,229: Key pressed: 0
+2026-03-14 06:57:44,369: Key pressed: 0
+2026-03-14 06:57:44,621: Key pressed: -
+2026-03-14 06:57:44,824: Key pressed: =
+2026-03-14 06:57:47,364: Special key pressed: Key.esc
